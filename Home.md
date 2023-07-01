@@ -1,22 +1,42 @@
 
-BulkHours is a solution of interactive education with real time interations.
-It facilitates the student follow-up by the teacher, and gives a platform to easily load package content to build courses.
+# Welcome to BulkHours, a (former-Bulk) Helper Courses
+
+![](https://github.com/guydegnol/bulkhours/data/BulkHours.png)
+
+# In few lines
+
+BulkHours was started as a standalone project:
+- To build a real interactivity between students and a teacher (through Jupyter notebooks).
+- To serve as as data provider, to support courses.
+
+After a successful use of the package in several courses, I have decided to share it on github.
+The industrialization of the package is still on-going but the aim remains the same:
+- Tools to easily share information between several notebooks,
+- Facilitate the students follow-up by a teacher [evaluation_cell_id](#evaluation_cell_id),
+- Tools to automaticaly evaluate exercices,
+- Integration of a variety of useful data to feed courses,
+- Tools to develop in C/C++/CUDA within a jupyter notebook environement
+
+Now, the actual priority is:
+- To write a clear documentation, to faciliate its use in the teacher community
+- To write covering tests, to improve the robustness of the package.
+
+For any question, please write a message [bulkhours](mailto:bulkhours@guydegnol.net).
 
 
-- [Data information page](data/README.md)
-- Method [evaluation_cell_id](#evaluation_cell_id)
-- Method [student_evaluation_function](#student_evaluation_function)
-- Method [is_equal](#is_equal)
-- Method [student_explanation_function](#student_explanation_function)
-- Method [compile_and_exec](#compile_and_exec)
-- [Plan of High Performance Programming on GPU course](bulkhours/hpc/README.md)
-- [Plan of the econometrics course](bulkhours/ecox/README.md)
+
+# Access someone else cell content
+
+A typical case is a student and a teacher who wants to share cell information:
+
+![](data/Evaluation.gif)
 
 
 ### `evaluation_cell_id` <a name="evaluation_cell_id"></a>
 
 To evaluate a notebook, you need to tag a cell using `evaluation_cell_id` magic method (lmine or cell). 
 By doing this, your cell will link several users cells (example: between one teacher with his students).
+
 
 ```console
 %%evaluation_cell_id -h 
@@ -29,9 +49,22 @@ usage: %%evaluation_cell_id -i CELL_ID
 
 You have several types of cell available, 
 
+
+
+- [Data information page](data/README.md)
+- Method [student_evaluation_function](#student_evaluation_function)
+- Method [is_equal](#is_equal)
+- Method [student_explanation_function](#student_explanation_function)
+- Method [compile_and_exec](#compile_and_exec)
+- [Plan of High Performance Programming on GPU course](bulkhours/hpc/README.md)
+- [Plan of the econometrics course](bulkhours/ecox/README.md)
+
+
+
 ### `compile_and_exec` <a name="compile_and_exec"></a>
 
 Working with Cuda/C++ methods
+
 
 
 ```console

@@ -2,14 +2,9 @@ When giving a course, we want to link students notebooks cells with the teachers
 
 ![](https://github.com/guydegnol/bulkhours/blob/main/data/Evaluation.gif)
 
-To do that, we need to tag a cell with a unique id.
-The magic method
-
-
-
-By doing this, your cell will link several users cells (example: between one teacher with his students).
-
-
+To do that, we need to tag a [cell](glossary#notebook_cell) with a unique id.
+This is the purpose of the [magic command](glossary#magic_command) `evaluation_cell_id`
+Let's look at the help menu of the command:
 
 ```console
 %%evaluation_cell_id -h 

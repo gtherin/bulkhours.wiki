@@ -1,7 +1,7 @@
 # Welcome to BulkHours documentation page
 
 [AAAAAAAA](🧑‍🎓Documentations of the main students'methods:)
-[My label](section1)
+[My label](#section1)
 
 
 

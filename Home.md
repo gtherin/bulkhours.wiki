@@ -1,7 +1,7 @@
 # Welcome to BulkHours documentation page
 
-[AAAAAAAA](🧑‍🎓Documentations of the main students'methods:)
-[My label](#section1)
+
+[Examples](#examples) [2. Predictive maintenance](#Predictive_Maintenance) [3. Computing](#Computing) 
 
 
 
@@ -17,7 +17,7 @@
 **⚠️The documentation writing is an on-going process 🚧! (📧 [contact](mailto:bulkhours@guydegnol.net)).**
 
 
-## 🎒Usage in few examples:
+## 🎒Usage in few examples:<a id="examples"></a>
 
 ### 🔗[**`1_Simple_Exercice_Automation`**](https://github.com/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb)
 - Create a exercice with real-time monitoring

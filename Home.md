@@ -1,35 +1,45 @@
 # Welcome to BulkHours documentation page
 
-This is the documentation of the [BulkHours package](https://github.com/guydegnol/bulkhours/) (📧 [contact](mailto:bulkhours@guydegnol.net))**.
 
 ![](https://github.com/guydegnol/bulkhours/data/BulkHours.png)
 
-**⚠️The documentation writing is an on-going process 🚧!**
+### 🛠️The aim of the package (tailored to data science and IT courses):
+- 🔗 Create a real-time interactivity between 🧑‍🎓students and 👨‍🏫teachers (through Jupyter notebooks),
+- 📈 Serve as as data provider for practical case studies to support courses,
+- 🤖 Automatic evaluation of students,
+- 👨‍💻 Tools to develop in C/C++/CUDA within a jupyter notebook environement (with a python kernel),
+- 🧠 Simple Interfaces with new machine learning trends packages🤗.
+
+**⚠️The documentation writing is an on-going process 🚧! (📧 [contact](mailto:bulkhours@guydegnol.net)).**
+
 
 
 In few examples:
 
+- [**`1_Simple_Exercice_Automation`**](https://github.com/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) 
+
+- [**`2_Course_Edition`**](https://github.com/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb) 
+
+- [**`3_Simple_Cpp_Course`**](https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) 
+
+- [**`4_Global_Warming_Course`**](https://github.com/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) 
+
+- [**`5_Machine_Learning_reinforcment_Learning`**](https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) 
+
+- [**`6_Predict_Covid_Cases`**](https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) 
+
+- [**`7_Add_new_dataset`**](https://github.com/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset.md) 
+- [**`README`**](https://github.com/guydegnol/bulkhours/blob/main/examples/README.md) 
 
 
-# In few lines
+Doc of API main functions
+- evaluation_cell_d
+- compile_and_exec
+- student_evaluation_function
+- student_explanation_function
+- is_equal
+- get_data
 
-BulkHours was started as a standalone project:
-- To build a real interactivity between students and a teacher (through Jupyter notebooks).
-- To serve as as data provider, to support courses.
-
-After a successful use of the package in several courses, I have decided to share it on github.
-The industrialization of the package is still on-going but the aim remains the same:
-- Tools to easily share information between several notebooks,
-- Facilitate the students follow-up by a teacher [evaluation_cell_id](#evaluation_cell_id),
-- Tools to automaticaly evaluate exercices,
-- Integration of a variety of useful data to feed courses,
-- Tools to develop in C/C++/CUDA within a jupyter notebook environement
-
-Now, the actual priority is:
-- To write a clear documentation, to faciliate its use in the teacher community
-- To write covering tests, to improve the robustness of the package.
-
-For any question, please write a message [bulkhours](mailto:bulkhours@guydegnol.net).
 
 
 # Access someone else cell content
@@ -37,6 +47,9 @@ For any question, please write a message [bulkhours](mailto:bulkhours@guydegnol.
 A typical case is a student and a teacher who wants to share cell information:
 
 ![](data/Evaluation.gif)
+
+
+Main API functions
 
 
 ### `evaluation_cell_id` <a name="evaluation_cell_id"></a>
@@ -55,7 +68,6 @@ usage: %%evaluation_cell_id -i CELL_ID
 ```
 
 You have several types of cell available, 
-
 
 
 - [Data information page](data/README.md)

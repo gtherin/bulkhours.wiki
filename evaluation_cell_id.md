@@ -1,10 +1,8 @@
+When giving a course, we want to link students notebooks cells with the teachers one:
 
+![](https://github.com/guydegnol/bulkhours/blob/main/data/Evaluation.gif)
 
-A typical case is a student and a teacher who wants to share cell information:
-
-![](data/Evaluation.gif)
-
-To evaluate a notebook, you need to tag a cell using `evaluation_cell_id` magic method (lmine or cell). 
+To do that, we need , you need to tag a cell using `evaluation_cell_id` magic method (lmine or cell). 
 By doing this, your cell will link several users cells (example: between one teacher with his students).
 
 

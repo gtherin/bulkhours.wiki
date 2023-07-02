@@ -29,28 +29,28 @@
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb) 
 
 <a id="7_Add_new_dataset"></a>
-### 📈[**`3. Add_new_dataset`**](https://github.com/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset.md)
+### 📈[**`3. Add a new dataset`**](https://github.com/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset.md)
 - How to load data from the package
 - How to add a new dataset
 
-### 🧮[**`4. Simple_Cpp_Course`**](https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb)<a id="3_Simple_Cpp_Course"></a>
+### 🧮[**`4. Simple Cpp Course`**](https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb)<a id="3_Simple_Cpp_Course"></a>
 - Create a exercice with real-time monitoring
 - Vizualize the exercice of a student
 - Build up an automatic evaluation of the exercice.<br/>
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) 
 
 <a id="4_Global_Warming_Course"></a>
-### 🌍[**`5. Global_Warming_Course`**](https://github.com/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb)
+### 🌍[**`5. Global Warming Course`**](https://github.com/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb)
 An exercice using the bulkhours database<br/>
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) 
 
 <a id="5_Machine_Learning_reinforcement_Learning"></a>
-### 🧠[**`6. Machine_Learning_reinforcement_Learning`**](https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb)
+### 🧠[**`6. Machine Learning example`**](https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb)
 An exercice using the bulkhours database, and connection to other sites.<br/>
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) 
 
 <a id="6_Predict_Covid_Cases"></a>
-### 🦠[**`7. Predict_Covid_Cases`**](https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb)
+### 🦠[**`7. Predict Covid Cases`**](https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb)
 An exercice using the bulkhours database<br/>
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) 
 

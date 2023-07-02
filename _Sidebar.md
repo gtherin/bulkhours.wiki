@@ -5,7 +5,7 @@
  * 📈[**`7_Add_new_dataset`**](https://github.com/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset.md) 
  * 🧮[**`3_Simple_Cpp_Course`**](https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb)
  * 🌍[**`4_Global_Warming_Course`**](https://github.com/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb)
- * 🧠[**`5_Machine_Learning_reinforcement_Learning`**](https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb)
+ * 🧠[**`Machine Learning reinforcement Learning`**](https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb)
  * 🦠[**`6_Predict_Covid_Cases`**](https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb)
 * [🧑‍🎓Main methods](#methods1)
  * 📱[**`bulkhours.init_env(email=MY_EMAIL)`**](summary.md)

@@ -50,25 +50,25 @@ An exercice using the bulkhours database<br/>
 
 ## 🧑‍🎓Documentation of the main methods<a id="methods1"></a>
 
-### 📱[**`bulkhours.init_env(email=MY_EMAIL)`**](summary.md)
->You have to identify yourself to be able to share your cell with others [▶️📚](summary.md).
+### 📱[**`bulkhours.init_env(email=MY_EMAIL)`**](init_env)
+>You have to identify yourself to be able to share your cell with others [▶️📚](init_env).
 
-### 🔗[**`%%evaluation_cell_id -i MY_EXERCICE_ID`**](evaluation_cell_id.md)
->Calling this jupyter magic method is important to identify and link cells from different notebooks [▶️📚](evaluation_cell_id.md).
+### 🔗[**`%%evaluation_cell_id -i MY_EXERCICE_ID`**](evaluation_cell_id)
+>Calling this jupyter magic method is important to identify and link cells from different notebooks [▶️📚](evaluation_cell_id).
 
-### 🧮[**`%%compile_and_exec -c {nvcc,g++,gcc} `**](compile_and_exec.md)
->This magic method will compile and run the content of the current cell [▶️📚](compile_and_exec.md).
+### 🧮[**`%%compile_and_exec -c {nvcc,g++,gcc} `**](compile_and_exec)
+>This magic method will compile and run the content of the current cell [▶️📚](compile_and_exec).
 
 ## 👨‍🏫Documentation of the main teachers methods<a id="methods2"></a>
 
-### ❓[**`def student_evaluation_function()`**](student_evaluation_function.md)
->It will be used to automaticaly estimate the exercice. If not defined, no automatic evaluation should ne available[▶️📚](student_evaluation_function.md).
+### ❓[**`def student_evaluation_function()`**](student_evaluation_function)
+>It will be used to automaticaly estimate the exercice. If not defined, no automatic evaluation should ne available[▶️📚](student_evaluation_function).
 
-### 💡[**`def student_explanation_function()`**](student_explanation_function.md)
->When it is defined in a cell, this code will be executed after the publication of the correction to give explanation to students. It not present, nothing happen[▶️📚](student_explanation_function.md).
+### 💡[**`def student_explanation_function()`**](student_explanation_function)
+>When it is defined in a cell, this code will be executed after the publication of the correction to give explanation to students. It not present, nothing happen[▶️📚](student_explanation_function).
 
-### 💻[**`bulkhours.is_equal(DATA_TO_TEST)`**](is_equal.md)
->This method compares the students results data with reference data (by default, the teacher's data)[▶️📚](is_equal.md).
+### 💻[**`bulkhours.is_equal(DATA_TO_TEST)`**](is_equal)
+>This method compares the students results data with reference data (by default, the teacher's data)[▶️📚](is_equal).
 
 ### 📈[**`bulkhours.get_data(MY_DATASET)`**](get_data)
 >This is a standard way to get bulkhours data[▶️📚](get_data).
@@ -79,8 +79,8 @@ An exercice using the bulkhours database<br/>
 ### 📰[**`bulkhours.admin.summary()`**](summary)
 >This will show a resumé of all the students situation[▶️📚](summary).
 
-### ✏️[**`bulkhours.admin.evaluate(MY_EXERCICE_ID, STUDENT_EMAIL)`**](https://github.com/guydegnol/bulkhours/wiki/evaluate)
->If you want to show the specific work of a particular student[▶️📚](https://github.com/guydegnol/bulkhours/wiki/evaluate).
+### ✏️[**`bulkhours.admin.evaluate(MY_EXERCICE_ID, STUDENT_EMAIL)`**](evaluate)
+>If you want to show the specific work of a particular student[▶️📚](evaluate).
 
 
 

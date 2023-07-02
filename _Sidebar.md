@@ -5,7 +5,7 @@
 > 3. 📈[**`Add_new_dataset`**](Home#7_Add_new_dataset) 
 > 4. 🧮[**`Simple_Cpp_Course`**](Home#3_Simple_Cpp_Course)
 > 5. 🌍[**`Global_Warming_Course`**](Home#4_Global_Warming_Course)
-> 6. 🧠[**`Machine Learning reinforcement Learning`**](Home#5_Machine_Learning_reinforcement_Learning)
+> 6. 🧠[**`A bit of Machine Learning`**](Home#5_Machine_Learning_reinforcement_Learning)
 > 7. 🦠[**`Predict_Covid_Cases`**](Home#6_Predict_Covid_Cases)
 * [🧑‍🎓Main methods](#methods1)
 > * 📱[**`bulkhours.init_env`**](init_env)

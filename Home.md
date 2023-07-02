@@ -14,7 +14,8 @@
 
 ## 🎒Usage in few examples<a id="examples"></a>
 
-### 🔗[**`1. Simple exercice automation`**](https://github.com/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) <a id="1_Simple_Exercice_Automation"></a>
+<a id="1_Simple_Exercice_Automation"></a>
+### 🔗[**`1. Simple exercice automation`**](https://github.com/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) 
 - Create a exercice with real-time monitoring
 - Vizualize the exercice of a student
 - Build up an automatic evaluation of the exercice.<br/>

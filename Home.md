@@ -79,8 +79,8 @@ An exercice using the bulkhours database<br/>
 ### 📰[**`bulkhours.admin.summary()`**](summary.md)
 >This will show a resumé of all the students situation[▶️📚](summary.md).
 
-### ✏️[**`bulkhours.admin.evaluate(MY_EXERCICE_ID, STUDENT_EMAIL)`**](evaluate.md)
->If you want to show the specific work of a particular student[▶️📚](evaluate.md).
+### ✏️[**`bulkhours.admin.evaluate(MY_EXERCICE_ID, STUDENT_EMAIL)`**](https://github.com/guydegnol/bulkhours/wiki/evaluate.md)
+>If you want to show the specific work of a particular student[▶️📚](https://github.com/guydegnol/bulkhours/wiki/evaluate.md).
 
 
 

@@ -19,4 +19,4 @@
 > * 📋[**`bulkhours.admin.dashboard`**](dashboard)
 > * 📰[**`bulkhours.admin.summary`**](summary)
 > * ✏️[**`bulkhours.admin.evaluate`**](evaluate)
-* [📈Available data](https://github.com/guydegnol/bulkhours/data/README.md) 
+* [📈Available data](https://github.com/guydegnol/bulkhours/blob/main/data/README.md) 

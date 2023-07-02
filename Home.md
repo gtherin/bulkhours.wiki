@@ -3,7 +3,7 @@
 
 ![](https://github.com/guydegnol/bulkhours/data/BulkHours.png)
 
-### 🛠️The aim of the package (tailored to data science and IT courses):
+## 🛠️The aim of the package (tailored to data science and IT courses):
 - 🔗 Create a real-time interactivity between 🧑‍🎓students and 👨‍🏫teachers (through Jupyter notebooks),
 - 📈 Serve as as data provider for practical case studies to support courses,
 - 🤖 Automatic evaluation of students,
@@ -13,67 +13,50 @@
 **⚠️The documentation writing is an on-going process 🚧! (📧 [contact](mailto:bulkhours@guydegnol.net)).**
 
 
-### Doc in few examples:
+## 🎒Doc in few examples:
 
-- [**`1_Simple_Exercice_Automation`**](https://github.com/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) 
+### [**`1_Simple_Exercice_Automation`**](https://github.com/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb)
+- Create a exercice with real-time monitoring
+- Vizualize the exercice of a student
+- Build up an automatic evaluation of the exercice.<br/>
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb)
 
-- [**`2_Course_Edition`**](https://github.com/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb) 
+### [**`2_Course_Edition`**](https://github.com/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb)
+- Edit the classrooms composition,
+- Edit the notebooks and global parameters,
+- How to follow up the students activity.<br/>
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb) 
+***
 
-- [**`3_Simple_Cpp_Course`**](https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) 
+### [**`7_Add_new_dataset`**](https://github.com/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset.md) 
+- How to load data from the package
+- How to add a new dataset
+***
 
-- [**`4_Global_Warming_Course`**](https://github.com/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) 
+### [**`3_Simple_Cpp_Course`**](https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) 
+***
 
-- [**`5_Machine_Learning_reinforcment_Learning`**](https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) 
+###  [**`4_Global_Warming_Course`**](https://github.com/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) 
+***
 
-- [**`6_Predict_Covid_Cases`**](https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) 
+###  [**`5_Machine_Learning_reinforcment_Learning`**](https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) 
+***
 
-- [**`7_Add_new_dataset`**](https://github.com/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset.md) 
-- [**`README`**](https://github.com/guydegnol/bulkhours/blob/main/examples/README.md) 
-
-### Doc of the emblematic api methods:
-
-- evaluation_cell_id: This function is a key method
-- compile_and_exec
-- student_evaluation_function
-- student_explanation_function
-- is_equal
-- get_data
-
-
-
-# Access someone else cell content
-
-A typical case is a student and a teacher who wants to share cell information:
-
-![](data/Evaluation.gif)
+###  [**`6_Predict_Covid_Cases`**](https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) 
+***
 
 
-Main API functions
+## Doc of the main API methods:
 
-
-### `evaluation_cell_id` <a name="evaluation_cell_id"></a>
-
-To evaluate a notebook, you need to tag a cell using `evaluation_cell_id` magic method (lmine or cell). 
-By doing this, your cell will link several users cells (example: between one teacher with his students).
-
-
-```console
-%%evaluation_cell_id -h 
-
-usage: %%evaluation_cell_id -i CELL_ID 
-            [-t {base,checkboxes,bkcode,code_project,codetext,floatslider,formula,intslider,markdown,radios,bkscript,table,textarea}]
-            [-w WIDGETS] [-l LABEL] [-o OPTIONS] [-d DEFAULT]
-            [-u USER] [-a ANSWER] [-h] [-p PUPPET]
-```
-
-You have several types of cell available, 
+###  [**`evaluation_cell_id`**](evaluation_cell_id.md)
+###  [**`compile_and_exec`**](compile_and_exec.md)
+###  [**`student_evaluation_function`**](student_evaluation_function.md)
+###  [**`student_explanation_function`**](student_explanation_function.md)
+###  [**`is_equal`**](is_equal.md)
+###  [**`get_data`**](get_data.md)
 
 
 - [Data information page](data/README.md)
-- Method [student_evaluation_function](#student_evaluation_function)
-- Method [is_equal](#is_equal)
-- Method [student_explanation_function](#student_explanation_function)
-- Method [compile_and_exec](#compile_and_exec)
 
 
 ### `compile_and_exec` <a name="compile_and_exec"></a>

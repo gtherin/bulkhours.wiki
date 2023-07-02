@@ -2,8 +2,13 @@ When giving a course, we want to link students notebooks cells with the teachers
 
 ![](https://github.com/guydegnol/bulkhours/blob/main/data/Evaluation.gif)
 
-To do that, we need , you need to tag a cell using `evaluation_cell_id` magic method (lmine or cell). 
+To do that, we need to tag a cell with a unique id.
+The magic method
+
+
+
 By doing this, your cell will link several users cells (example: between one teacher with his students).
+
 
 
 ```console

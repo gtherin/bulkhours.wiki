@@ -50,25 +50,39 @@ An exercice using the bulkhours database, and connection to other sites.<br/>
 An exercice using the bulkhours database<br/>
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) 
 
-##🧑‍🎓Documentations of the main students'methods<a id="methods1"></a>
+## 🧑‍🎓Documentations of the main students methods<a id="methods1"></a>
+
+### 📱[**`bulkhours.init_env(email=MY_EMAIL)`**](summary.md)
+>You have to identify yourself to be able to share your cell with others [▶️📚](summary.md).
 
 ### 🔗[**`%%evaluation_cell_id -i MY_EXERCICE_ID`**](evaluation_cell_id.md)
-### 📱[**`bulkhours.init_env(email=MY_EMAIL)`**](summary.md)
-### 🧮[**`%%compile_and_exec -c {nvcc,g++,gcc} `**](compile_and_exec.md)
+>Calling this jupyter magic method is important to identify and link cells from different notebooks [▶️📚](evaluation_cell_id.md).
 
-## 👨‍🏫Documentations of the main teachers'methods<a id="methods2"></a>
+### 🧮[**`%%compile_and_exec -c {nvcc,g++,gcc} `**](compile_and_exec.md)
+>This magic method will compile and run the content of the current cell [▶️📚](compile_and_exec.md).
+
+## 👨‍🏫Documentations of the main teachers methods<a id="methods2"></a>
 
 ### ❓[**`def student_evaluation_function()`**](student_evaluation_function.md)
-When it is defined in a cell, it will be used to automaticaly estimate the exercice.
+>It will be used to automaticaly estimate the exercice. If not defined, no automatic evaluation should ne available[▶️📚](student_evaluation_function.md).
 
 ### 💡[**`def student_explanation_function()`**](student_explanation_function.md)
-When it is defined in a cell, this code will be executed after the publication of the correction to give explanation to students.
+>When it is defined in a cell, this code will be executed after the publication of the correction to give explanation to students. It not present, nothing happen[▶️📚](student_explanation_function.md).
 
 ### 💻[**`bulkhours.is_equal(DATA_TO_TEST)`**](is_equal.md)
+>This method compares the students results data with reference data (by default, the teacher's data)[▶️📚](is_equal.md).
+
 ### 📈[**`bulkhours.get_data(MY_DATASET)`**](get_data.md)
+>This is a standard way to get bulkhours data[▶️📚](get_data.md).
+
 ### 📋[**`bulkhours.admin.dashboard(MY_DATASET)`**](dashboard.md)
+>Main menu to configure the course parameters[▶️📚](dashboard.md).
+
 ### 📰[**`bulkhours.admin.summary()`**](summary.md)
+>This will show a resumé of all the students situation[▶️📚](summary.md).
+
 ### ✏️[**`bulkhours.admin.evaluate(MY_EXERCICE_ID, STUDENT_EMAIL)`**](dashboard.md)
+>If you want to show the specific work of a particular student[▶️📚](dashboard.md).
 
 
 

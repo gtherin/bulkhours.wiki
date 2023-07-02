@@ -36,16 +36,14 @@
 - Vizualize the exercice of a student
 - Build up an automatic evaluation of the exercice.<br/>
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) 
-***
 
 ###  [**`4_Global_Warming_Course`**](https://github.com/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb)
 An exercice using the bulkhours database<br/>
 [![Open In Colab] (https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) 
-***
 
 ###  [**`5_Machine_Learning_reinforcement_Learning`**](https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb)
 An exercice using the bulkhours database, and connection to other sites.<br/>
- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) 
 
 ###  [**`6_Predict_Covid_Cases`**](https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb)
 An exercice using the bulkhours database
@@ -53,10 +51,10 @@ An exercice using the bulkhours database
 
 ## Doc of the main API methods:
 
-###  [**`evaluation_cell_id`**](evaluation_cell_id.md)
-###  [**`compile_and_exec`**](compile_and_exec.md)
-###  [**`student_evaluation_function`**](student_evaluation_function.md)
-###  [**`student_explanation_function`**](student_explanation_function.md)
-###  [**`is_equal`**](is_equal.md)
-###  [**`get_data`**](get_data.md)
+###  [**`%%evaluation_cell_id -i MY_EXERCICE_ID`**](evaluation_cell_id.md)
+###  [**`%%compile_and_exec -c {nvcc,g++,gcc} `**](compile_and_exec.md)
+###  [**`student_evaluation_function()`**](student_evaluation_function.md)
+###  [**`student_explanation_function()`**](student_explanation_function.md)
+###  [**`bulkhours.is_equal(DATA_TO_TEST)`**](is_equal.md)
+###  [**`bulkhours.get_data(MY_DATASET)`**](get_data.md)
 

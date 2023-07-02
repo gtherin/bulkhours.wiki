@@ -13,8 +13,7 @@
 **⚠️The documentation writing is an on-going process 🚧! (📧 [contact](mailto:bulkhours@guydegnol.net)).**
 
 
-
-In few examples:
+### Doc in few examples:
 
 - [**`1_Simple_Exercice_Automation`**](https://github.com/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) 
 
@@ -31,9 +30,9 @@ In few examples:
 - [**`7_Add_new_dataset`**](https://github.com/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset.md) 
 - [**`README`**](https://github.com/guydegnol/bulkhours/blob/main/examples/README.md) 
 
+### Doc of the emblematic api methods:
 
-Doc of API main functions
-- evaluation_cell_d
+- evaluation_cell_id: This function is a key method
 - compile_and_exec
 - student_evaluation_function
 - student_explanation_function

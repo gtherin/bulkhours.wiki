@@ -1,5 +1,9 @@
 # Welcome to BulkHours documentation page
 
+[AAAAAAAA](🧑‍🎓Documentations of the main students'methods:)
+[My label](section1)
+
+
 
 ![](https://github.com/guydegnol/bulkhours/data/BulkHours.png)
 
@@ -39,7 +43,7 @@
 
 ### 🌍[**`4_Global_Warming_Course`**](https://github.com/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb)
 An exercice using the bulkhours database<br/>
-[![Open In Colab] (https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb) 
 
 ### 🧠[**`5_Machine_Learning_reinforcement_Learning`**](https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb)
 An exercice using the bulkhours database, and connection to other sites.<br/>
@@ -49,7 +53,7 @@ An exercice using the bulkhours database, and connection to other sites.<br/>
 An exercice using the bulkhours database<br/>
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) 
 
-## 🧑‍🎓Documentations of the main students'methods:
+##[section1] 🧑‍🎓Documentations of the main students'methods:
 
 ### 🔗[**`%%evaluation_cell_id -i MY_EXERCICE_ID`**](evaluation_cell_id.md)
 ### 📱[**`bulkhours.init_env(email=MY_EMAIL)`**](summary.md)
@@ -57,8 +61,12 @@ An exercice using the bulkhours database<br/>
 
 ## 👨‍🏫Documentations of the main teachers'methods:
 
-### ❓[**`student_evaluation_function()`**](student_evaluation_function.md)
-### 💡[**`student_explanation_function()`**](student_explanation_function.md)
+### ❓[**`def student_evaluation_function()`**](student_evaluation_function.md)
+When it is defined in a cell, it will be used to automaticaly estimate the exercice.
+
+### 💡[**`def student_explanation_function()`**](student_explanation_function.md)
+When it is defined in a cell, this code will be executed after the publication of the correction to give explanation to students.
+
 ### 💻[**`bulkhours.is_equal(DATA_TO_TEST)`**](is_equal.md)
 ### 📈[**`bulkhours.get_data(MY_DATASET)`**](get_data.md)
 ### 📋[**`bulkhours.admin.dashboard(MY_DATASET)`**](dashboard.md)

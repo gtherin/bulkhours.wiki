@@ -6,7 +6,7 @@
 > 4. 🧮[**`Simple_Cpp_Course`**](https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb)
 > 5. 🌍[**`Global_Warming_Course`**](https://github.com/guydegnol/bulkhours/blob/main/examples/4_Global_Warming_Course.ipynb)
 > 6. 🧠[**`Machine Learning reinforcement Learning`**](https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb)
-> * 🦠[**`Predict_Covid_Cases`**](https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb)
+> 7. 🦠[**`Predict_Covid_Cases`**](https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb)
 * [🧑‍🎓Main methods](#methods1)
 > * 📱[**`bulkhours.init_env`**](summary.md)
 > * 🔗[**`evaluation_cell_id`**](evaluation_cell_id.md)

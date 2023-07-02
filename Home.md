@@ -60,7 +60,7 @@ An exercice using the bulkhours database<br/>
 >You have to identify yourself to be able to share your cell with others [▶️📚](init_env).
 
 ### 🔗[**`%%evaluation_cell_id -i MY_EXERCICE_ID`**](evaluation_cell_id)
->Calling this jupyter magic method is important to identify and link cells from different notebooks [▶️📚](evaluation_cell_id).
+>Calling this jupyter magic command is important to identify and link cells from different notebooks [▶️📚](evaluation_cell_id).
 
 ### 🧮[**`%%compile_and_exec -c {nvcc,g++,gcc} `**](compile_and_exec)
 >This magic method will compile and run the content of the current cell [▶️📚](compile_and_exec).

@@ -70,11 +70,11 @@ An exercice using the bulkhours database<br/>
 ### 💻[**`bulkhours.is_equal(DATA_TO_TEST)`**](is_equal.md)
 >This method compares the students results data with reference data (by default, the teacher's data)[▶️📚](is_equal.md).
 
-### 📈[**`bulkhours.get_data(MY_DATASET)`**](get_data.md)
->This is a standard way to get bulkhours data[▶️📚](get_data.md).
+### 📈[**`bulkhours.get_data(MY_DATASET)`**](get_data)
+>This is a standard way to get bulkhours data[▶️📚](get_data).
 
-### 📋[**`bulkhours.admin.dashboard(MY_DATASET)`**](dashboard.md)
->Main menu to configure the course parameters[▶️📚](dashboard.md).
+### 📋[**`bulkhours.admin.dashboard(MY_DATASET)`**](dashboard)
+>Main menu to configure the course parameters[▶️📚](dashboard).
 
 ### 📰[**`bulkhours.admin.summary()`**](summary)
 >This will show a resumé of all the students situation[▶️📚](summary).

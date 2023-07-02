@@ -76,11 +76,11 @@ An exercice using the bulkhours database<br/>
 ### 📋[**`bulkhours.admin.dashboard(MY_DATASET)`**](dashboard.md)
 >Main menu to configure the course parameters[▶️📚](dashboard.md).
 
-### 📰[**`bulkhours.admin.summary()`**](summary.md)
->This will show a resumé of all the students situation[▶️📚](summary.md).
+### 📰[**`bulkhours.admin.summary()`**](summary)
+>This will show a resumé of all the students situation[▶️📚](summary).
 
-### ✏️[**`bulkhours.admin.evaluate(MY_EXERCICE_ID, STUDENT_EMAIL)`**](https://github.com/guydegnol/bulkhours/wiki/evaluate.md)
->If you want to show the specific work of a particular student[▶️📚](https://github.com/guydegnol/bulkhours/wiki/evaluate.md).
+### ✏️[**`bulkhours.admin.evaluate(MY_EXERCICE_ID, STUDENT_EMAIL)`**](https://github.com/guydegnol/bulkhours/wiki/evaluate)
+>If you want to show the specific work of a particular student[▶️📚](https://github.com/guydegnol/bulkhours/wiki/evaluate).
 
 
 

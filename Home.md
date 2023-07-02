@@ -4,7 +4,8 @@
 
 ## 🛠️The aim of the package (tailored to data science and IT courses):<a id="aim"></a>
 - 🔗Create a real-time interactivity between 🧑‍🎓students and 👨‍🏫teachers (through Jupyter notebooks),
-- 📈Serve as as data provider for practical case studies to support courses,
+- 📈Serve as as data provider for practical case studies to support courses * ([dataset list](https://github.com/guydegnol/bulkhours/blob/main/data/README.md))
+,
 - 🤖Automatic evaluation of students,
 - 👨‍💻Tools to develop in C/C++/CUDA within a jupyter notebook environement (with a python kernel),
 - 🧠Simple Interfaces with new machine learning trends packages🤗.

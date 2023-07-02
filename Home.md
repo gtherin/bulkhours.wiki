@@ -1,6 +1,6 @@
 # Welcome to BulkHours documentation page
 
-Doc shortcuts: [🛠️Mission](#aim) [🎒Examples](#examples) [🧑‍🎓Students'methods](#methods1) [👨‍🏫Teachers'methods](#methods2)  [📈Available data](https://github.com/guydegnol/bulkhours/data/README.md) 
+Doc shortcuts: [🛠️Mission](#aim) [🎒Examples](#examples) [🧑‍🎓Main methods](#methods1) [👨‍🏫Teachers'methods](#methods2)  [📈Available data](https://github.com/guydegnol/bulkhours/data/README.md) 
 
 ![](https://github.com/guydegnol/bulkhours/blob/main/data/BulkHours.png)
 
@@ -50,7 +50,7 @@ An exercice using the bulkhours database, and connection to other sites.<br/>
 An exercice using the bulkhours database<br/>
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) 
 
-## 🧑‍🎓Documentations of the main students methods<a id="methods1"></a>
+## 🧑‍🎓Documentation of the main methods<a id="methods1"></a>
 
 ### 📱[**`bulkhours.init_env(email=MY_EMAIL)`**](summary.md)
 >You have to identify yourself to be able to share your cell with others [▶️📚](summary.md).
@@ -61,7 +61,7 @@ An exercice using the bulkhours database<br/>
 ### 🧮[**`%%compile_and_exec -c {nvcc,g++,gcc} `**](compile_and_exec.md)
 >This magic method will compile and run the content of the current cell [▶️📚](compile_and_exec.md).
 
-## 👨‍🏫Documentations of the main teachers methods<a id="methods2"></a>
+## 👨‍🏫Documentation of the main teachers methods<a id="methods2"></a>
 
 ### ❓[**`def student_evaluation_function()`**](student_evaluation_function.md)
 >It will be used to automaticaly estimate the exercice. If not defined, no automatic evaluation should ne available[▶️📚](student_evaluation_function.md).

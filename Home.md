@@ -1,7 +1,15 @@
+# Welcome to BulkHours documentation page
 
-# Welcome to BulkHours, a (former-Bulk) Helper Courses
+This is the documentation of the [BulkHours package](https://github.com/guydegnol/bulkhours/) (📧 [contact](mailto:bulkhours@guydegnol.net))**.
 
 ![](https://github.com/guydegnol/bulkhours/data/BulkHours.png)
+
+**⚠️The documentation writing is an on-going process 🚧!**
+
+
+In few examples:
+
+
 
 # In few lines
 
@@ -22,7 +30,6 @@ Now, the actual priority is:
 - To write covering tests, to improve the robustness of the package.
 
 For any question, please write a message [bulkhours](mailto:bulkhours@guydegnol.net).
-
 
 
 # Access someone else cell content
@@ -56,9 +63,6 @@ You have several types of cell available,
 - Method [is_equal](#is_equal)
 - Method [student_explanation_function](#student_explanation_function)
 - Method [compile_and_exec](#compile_and_exec)
-- [Plan of High Performance Programming on GPU course](bulkhours/hpc/README.md)
-- [Plan of the econometrics course](bulkhours/ecox/README.md)
-
 
 
 ### `compile_and_exec` <a name="compile_and_exec"></a>

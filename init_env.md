@@ -1,16 +1,16 @@
 [Description](#Description) [Signature](#Signature) [Parameters](#Parameters) [Examples](#Examples)
 
-# Description
+### Description
 Initialize the environment of the user.
 
 
-# Signature
+### Signature
 ```python
 init_env(packages=None, email=None, subject=None, notebook_id=None, database=None, 
          openai_token=None, huggingface_token=None, packages=None, **kwargs)
 ```
 
-# Parameters
+### Parameters
 * **email**: email of the student/teacher
 * **subject**: subject of the course. Recommended to be unique for one entire subject
 * **notebook_id**: id of the current notenook. Recommended to be unique per notebook
@@ -40,7 +40,7 @@ database = {
 * **huggingface_token**: to activate huggingface functionalities [chatgpt, dall-e]
 * **packages**: packages to to be installed from pip or apt-get
 
-# Examples
+### Examples
 ```python
     bulkhours.init_env(
         email="the.lordoflight@got.grrm",  # Email of the teacher

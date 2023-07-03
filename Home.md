@@ -4,8 +4,7 @@
 
 ## 🛠️The aim of the package (tailored to data science and IT courses):<a id="aim"></a>
 - 🔗Create a real-time interactivity between 🧑‍🎓students and 👨‍🏫teachers (through Jupyter notebooks),
-- 📈Serve as as data provider for practical case studies to support courses * ([dataset list](https://github.com/guydegnol/bulkhours/blob/main/data/README.md))
-,
+- 📈Serve as as data provider for practical case studies to support courses * ([dataset list](https://github.com/guydegnol/bulkhours/blob/main/data/README.md)),
 - 🤖Automatic evaluation of students,
 - 👨‍💻Tools to develop in C/C++/CUDA within a jupyter notebook environement (with a python kernel),
 - 🧠Simple Interfaces with new machine learning trends packages🤗.
@@ -18,8 +17,8 @@
 
 <a id="1_Simple_Exercice_Automation"></a>
 ### 🔗[**`1.Sigmoid: evaluation automation`**](https://github.com/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) 
-- Create a exercice with real-time monitoring
-- Vizualize the exercice of a student
+- Create a exercice with real-time monitoring,
+- Vizualize the exercice of a student,
 - Build up an automatic evaluation of the exercice.<br/>
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb)
 
@@ -34,13 +33,14 @@
 ### 🌍[**`3.Global Warming: dataset studies`**](https://github.com/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset.ipynb)
 - How to explore data in the package,
 - How to load data from the package,
-- How to add a new dataset<br/>
+- How to add a new dataset.<br/>
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset.ipynb) 
 
 
-### 🧮[**`4.C++/CUDA review`**](https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb)<a id="3_Simple_Cpp_Course"></a>
-- Create a exercice with real-time monitoring
-- Vizualize the exercice of a student
+<a id="3_Simple_Cpp_Course"></a>
+### 🧮[**`4.C++/CUDA review`**](https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb)
+- Create a exercice with real-time monitoring,
+- Vizualize the exercice of a student,
 - Build up an automatic evaluation of the exercice.<br/>
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) 
 

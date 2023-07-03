@@ -28,6 +28,9 @@ student_evaluation_function(int max_score=10, int min_score=10, bool debug=false
 * **run**: run the code for the current cell
 * **show_code**: show the code of the evaluation method
 
+### Returns
+* **score**: the student score, a float between **min_score** and **max_score**.
+
 
 ### Examples
 

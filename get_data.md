@@ -4,12 +4,16 @@
 
 ### Signature
 ```python
-student_evaluation_function(max_score=None, min_score=None, debug=False, run=False, show_code=False)
+get_data(label, debug=False, run=False, show_code=False)
 ```
 
 ### Parameters
 
-* **min_score**: min_score of a student for this exercice
+* **label**: label of the data
+- If not found, it will try to find the file in the bulkhours/data directory.
+- If not found, it will try to load the file from the label directory
+The reader 
+
 * **max_score**: max_score of a student for this exercice
 ### Examples
 

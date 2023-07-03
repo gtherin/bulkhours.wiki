@@ -4,11 +4,20 @@
 
 ### Signature
 ```python
-student_evaluation_function(max_score=None, min_score=None, debug=False, run=False, show_code=False)
+dashboard(virtual_room=None, verbose=True)
 ```
 
 ### Parameters
 
-* **min_score**: min_score of a student for this exercice
-* **max_score**: max_score of a student for this exercice
+* **virtual_room**: switch to this virtual room
+* **verbose**: display some comments
+
+### Returns
+* a widget dashboard
+
 ### Examples
+
+```python
+bulkhours.admin.dashboard(virtual_room="room1")
+```
+

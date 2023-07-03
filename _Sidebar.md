@@ -1,6 +1,6 @@
 * [🛠️Mission](Home#aim)
 * [🎒Examples](Home#examples)
-> 1. 🔗[**`Sigmoid implementation: evaluation automation`**](Home#1_Simple_Exercice_Automation)
+> 1. 🔗[**`Sigmoid: evaluation automation`**](Home#1_Simple_Exercice_Automation)
 > 2. 📋[**`Course Edition`**](Home#2_Course_Edition)
 > 3. 🌍[**`Global Warming: dataset studies`**](Home#7_Add_new_dataset) 
 > 4. 🧮[**`Simple Cpp Course`**](Home#3_Simple_Cpp_Course)

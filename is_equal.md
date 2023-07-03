@@ -1,23 +1,39 @@
-### `is_equal` <a name="is_equal"></a>
+[Description](#Description) [Signature](#Signature) [Parameters](#Parameters) [Examples](#Examples)
 
-norm = Linf-norm, L2-norm, L1-norm, 
-distance = norm(|data_test - data_ref|)
+### Description
 
-# policy strict
-score = max_score if |distance < error| else min_score
-
-# policy gaussian
-score = exp(-((distance / error) ** 2) / 2) * (max_score - min_score) + min_score
-
+### Signature
 ```python
-def is_equal(data_test, data_ref, norm="Linf-norm", error=1e-8, policy="strict", min_score=0, max_score=10,
-):
+is_equal(data_test, data_ref, norm='Linf-norm', error=1e-8, policy='strict', min_score=0, max_score=10)
 ```
 
-- `data_test` should be:
+### Parameters
+
+* **data_test**: data to be checked. `data_test` should be:
 - a numpy compatible object (pandas.DataFrame, float, int, ...)
 - a list, should be converted in a numpy.array
 - a string (distance is estimated using a Ratcliff-Obershelp algorithm)
+
+* **data_ref**: by default teacher.data
+    
+* **norm**: element wise comparison by default:
+       - Linf-norm: distance = max(|data_test-data_ref|)
+       - L1-norm: distance = |data_test-data_ref|_1
+       - L2-norm:= distance = ||data_test-data_ref||_2
+    
+* **error**: tolerance on the results comparison
+* **min_score**: the minimal note a student can get. defaults to 0.
+* **max_score**: the maximal note a student can get. defaults to 10
+    
+* **policy**:
+      - strict: policy is max_score if |distance| < error, 0 otherwise
+      - gaussian: policy max_score * exp(-(distance/error)**2/2)
+
+### returns
+* **score**: the student score, a float between **min_score** and **max_score**.
+
+
+### Examples
 
 ```python
 
@@ -42,32 +58,10 @@ def student_evaluation_function(max_score=10, debug=False, run=False, run=False)
     return score
 ```
 
-
-### `student_evaluation_function` <a name="student_evaluation_function"></a>
-
-
 In a cell with the magic method `evaluation_cell_id` activated, 
 the codes of the student and the codes of the teacher are both run (using the current notebook previous variables).
 So variables of the cells are available in 2 different contexts: ``teacher` `student`.
 Example:
-
-```python
-data_test = image2vector(image)
-
-def student_evaluation_function():
-    data_ref = np.array([[0.67826139, 0.29380381, 0.90714982]])
-    score = 0
-    if np.max(np.abs(student.data_test-data_ref)) < 0.001:
-        score += 2
-    # Should be the same test than the previous one, assuming, teacher.my_tested_data = data_ref
-    if np.max(np.abs(student.my_tested_data-teacher.my_tested_data)) < 0.001:
-        score += 2
-    return score
-```
-
-This code is also run to estimate students notes
-
-
 
 
 ```c
@@ -89,28 +83,6 @@ float student_evaluation_function(bool debug=false, bool run=false, bool show_co
 }
 ```
 
----------
-`is_equal(data_test, data_ref, norm='Linf-norm', error=1e-08, policy='strict', min_score=0, max_score=10)`
-:   Return the student score compared to a benchmark value
-    
-    Parameters:
-    :param data_test: data to be checked
-    :param data_ref: by default teacher.data
-    
-    :param norm: element wise comparison by default:
-       - Linf-norm: distance = max(|data_test-data_ref|)
-       - L1-norm: distance = |data_test-data_ref|_1
-       - L2-norm:= distance = ||data_test-data_ref||_2
-    
-    :param error: tolerance on the results comparison
-    :param min_score: the minimal note a student can get. defaults to 0.
-    :param max_score: the maximal note a student can get. defaults to 10
-    
-    :param policy:
-      - strict: policy is max_score if |distance| < error, 0 otherwise
-      - gaussian: policy max_score * exp(-(distance/error)**2/2)
-    
-    :return: a note between the minimal note and maximal note
     
     examples
     return bulkhours.is_equal(data_test)

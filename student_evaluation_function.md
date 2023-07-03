@@ -12,10 +12,12 @@ So variables of the cells are available in 2 different contexts: ``teacher` `stu
 
 
 ### Signature
+* Python:
 ```python
 student_evaluation_function(max_score=None, min_score=None, debug=False, run=False, show_code=False)
 ```
 
+* C++:
 ```c++
 student_evaluation_function(int max_score=10, int min_score=10, bool debug=false, bool run=false, bool show_code=false)
 ```

@@ -1,7 +1,37 @@
-### Automatic evaluation
+[Description](#Description) [Signature](#Signature) [Parameters](#Parameters) [Examples](#Examples)
 
-    
+### Description
 
+This function is used for automatic evaluation.
+By default, no evaluation is possible.
+**For each cell, a teacher might define one to evaluate an exercice in the cell.**
+
+In a cell with the magic method `evaluation_cell_id` activated, 
+the codes of the student and the codes of the teacher are both run (using the current notebook previous variables).
+So variables of the cells are available in 2 different contexts: ``teacher` `student`.
+
+
+### Signature
+```python
+student_evaluation_function(max_score=None, min_score=None, debug=False, run=False, show_code=False)
+```
+
+```c++
+student_evaluation_function(int max_score=10, int min_score=10, bool debug=false, bool run=false, bool show_code=false)
+```
+
+### Parameters
+
+* **min_score**: min_score of a student for this exercice
+* **max_score**: max_score of a student for this exercice
+* **debug**: run in debug mode
+* **run**: run the code for the current cell
+* **show_code**: show the code of the evaluation method
+
+
+### Examples
+
+* Example 1
 ```python
 
 m_test = np.array([[0., 3, 4], [1, 6, 4]])
@@ -25,15 +55,7 @@ def student_evaluation_function(max_score=10, debug=False, run=False, run=False)
     return score
 ```
 
-
-### `student_evaluation_function` <a name="student_evaluation_function"></a>
-
-
-In a cell with the magic method `evaluation_cell_id` activated, 
-the codes of the student and the codes of the teacher are both run (using the current notebook previous variables).
-So variables of the cells are available in 2 different contexts: ``teacher` `student`.
-Example:
-
+* Example 2
 ```python
 data_test = image2vector(image)
 
@@ -48,11 +70,7 @@ def student_evaluation_function():
     return score
 ```
 
-This code is also run to estimate students notes
-
-
-
-
+* Example 3
 ```c
 %%evaluation_cell_id -i cpp -w scoa -l Construire une suite géométrique de raison 2 en C++, de 2 a 1024
 %%compile_and_exec -c g++

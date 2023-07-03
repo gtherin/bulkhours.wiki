@@ -9,6 +9,7 @@ Initialize the environment of the user.
 init_env(packages=None, email=None, subject=None, notebook_id=None, database=None, 
          openai_token=None, huggingface_token=None, packages=None, **kwargs)
 ```
+[[Source](https://github.com/guydegnol/bulkhours/blob/09cbce81b80bf772053347399089c836e7f89377/bulkhours/core/logins.py)]
 
 ### Parameters
 * **email**: email of the student/teacher

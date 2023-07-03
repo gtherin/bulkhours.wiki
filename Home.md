@@ -68,6 +68,10 @@ An exercice using the bulkhours database<br/>
 ### 🧮[**`%%compile_and_exec -c {nvcc,g++,gcc} `**](compile_and_exec)
 >This magic method will compile and run the content of the current cell [▶️📚](compile_and_exec).
 
+### 📈[**`bulkhours.get_data(MY_DATASET)`**](get_data)
+>This is a standard way to get bulkhours data[▶️📚](get_data).
+
+
 ## 👨‍🏫Documentation of the main teachers methods<a id="methods2"></a>
 
 ### ❓[**`def student_evaluation_function()`**](student_evaluation_function)
@@ -78,9 +82,6 @@ An exercice using the bulkhours database<br/>
 
 ### 💻[**`bulkhours.is_equal(DATA_TO_TEST)`**](is_equal)
 >This method compares the students results data with reference data (by default, the teacher's data)[▶️📚](is_equal).
-
-### 📈[**`bulkhours.get_data(MY_DATASET)`**](get_data)
->This is a standard way to get bulkhours data[▶️📚](get_data).
 
 ### 📋[**`bulkhours.admin.dashboard(MY_DATASET)`**](dashboard)
 >Main menu to configure the course parameters[▶️📚](dashboard).

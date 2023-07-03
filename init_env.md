@@ -1,4 +1,10 @@
 
+[Description](#Description)
+[Signature](#Signature)
+[Parameters](#Parameters)
+[Examples](#Examples)
+
+
 # Description
 Initialize the environment of the user
 

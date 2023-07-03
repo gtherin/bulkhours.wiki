@@ -4,14 +4,18 @@
 
 ### Signature
 ```python
-student_evaluation_function(max_score=None, min_score=None, debug=False, run=False, show_code=False)
+evaluate(cell_id, user="NEXT", show_correction=False, style=None, **kwargs)
 ```
 
 ### Parameters
 
-* **min_score**: min_score of a student for this exercice
-* **max_score**: max_score of a student for this exercice
+* **cell_id**: min_score of a student for this exercice
+* **show_correction**: max_score of a student for this exercice
+* **style**: None, might be dark
+
 ### Examples
 
-
+```python
 bulkhours.admin.evaluate("my_first_exercice", user="dave.gahan@bulkhours.org", show_correction=False)
+```
+

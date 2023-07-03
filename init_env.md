@@ -1,4 +1,17 @@
 
+<p style="width: 350px;padding: 20px;background: papayawhip;">
+init_env(packages=None, 
+         email=None,
+         subject=None,
+             notebook_id=None,
+             database=None,
+             openai_token=None,
+             huggingface_token=None,
+             packages=None,
+             **kwargs)
+</p>
+
+
 
 
 ```python

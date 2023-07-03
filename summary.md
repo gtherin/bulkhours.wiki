@@ -4,11 +4,30 @@
 
 ### Signature
 ```python
-student_evaluation_function(max_score=None, min_score=None, debug=False, run=False, show_code=False)
+summary(
+    no_admin=False,
+    reload_cache=True,
+    cinfo="*.n",
+    update_git=False,
+    columns=None,
+    cmap="RdBu",  # bwr_r RdBu
+    **kwargs,
+)
 ```
 
 ### Parameters
 
-* **min_score**: min_score of a student for this exercice
-* **max_score**: max_score of a student for this exercice
+* **no_admin**: Do not show the admin in the summary
+* **reload_cache**: input data to do the test
+* **cinfo**: by default, display the notes
+* **columns**: Only show selecetd columns
+* **cmap**: Colormap to use the notes
+* **update_git**: update data on the cloud
+
+### Returns
+
+ * a table (Styler DataFrame) with users and exercices done
+
+
 ### Examples
+

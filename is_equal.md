@@ -10,9 +10,9 @@ is_equal(data_test, data_ref, norm='Linf-norm', error=1e-8, policy='strict', min
 ### Parameters
 
 * **data_test**: data to be checked. `data_test` should be:
-- a numpy compatible object (pandas.DataFrame, float, int, ...)
-- a list, should be converted in a numpy.array
-- a string (distance is estimated using a Ratcliff-Obershelp algorithm)
+>* a numpy compatible object (pandas.DataFrame, float, int, ...)
+>* a list, should be converted in a numpy.array
+>* a string (distance is estimated using a Ratcliff-Obershelp algorithm)
 
 * **data_ref**: by default teacher.data
     

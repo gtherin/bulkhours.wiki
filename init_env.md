@@ -1,4 +1,3 @@
-
 <p style="width: 350px;padding: 20px;background: papayawhip;">
 init_env(packages=None, 
          email=None,
@@ -10,7 +9,13 @@ init_env(packages=None,
              packages=None,
              **kwargs)
 </p>
+<p style="font-size:16px;color:red;">here your text</p>
+<fo,nt>here your text</p>
 
+```diff
++ this will be highlighted in green
+- this will be highlighted in red
+```
 
 
 

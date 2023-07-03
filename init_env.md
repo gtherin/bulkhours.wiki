@@ -6,7 +6,8 @@ Initialize the environment of the user.
 
 # Signature
 ```python
-init_env(packages=None, email=None, subject=None, notebook_id=None, database=None, openai_token=None, huggingface_token=None, packages=None, **kwargs)
+init_env(packages=None, email=None, subject=None, notebook_id=None, database=None, 
+         openai_token=None, huggingface_token=None, packages=None, **kwargs)
 ```
 
 # Parameters

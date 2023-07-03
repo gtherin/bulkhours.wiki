@@ -55,6 +55,11 @@ def student_evaluation_function(max_score=10, debug=False, run=False, run=False)
     # Compare standard outputs of student and teacher executions. Strings distances are estimated using a Ratcliff-Obershelp algorithm
     score += bulkhours.is_equal(student.stdout, teacher.stdout, policy="gaussian", error=0.2, max_score=1)
 
+    return bulkhours.is_equal(data_test)
+    return bulkhours.is_equal(my_func(data), teacher.my_func(data), error=1e-8)
+    return bulkhours.is_equal(data_test, data_ref=0.9525741268)
+    return bulkhours.is_equal(data_test, data_ref=np.array([1, 2, 3]), max_score=5, policy="strict", error=1e-8)
+    return bulkhours.is_equal(data_test, data_ref=3, max_score=5, policy="gaussian", error=1e-8)
     return score
 ```
 
@@ -82,11 +87,3 @@ float student_evaluation_function(bool debug=false, bool run=false, bool show_co
     return bulkhours.is_equal(student.stdout, teacher.stdout, policy="gaussian", error=0.1);
 }
 ```
-
-    
-    examples
-    return bulkhours.is_equal(data_test)
-    return bulkhours.is_equal(my_func(data), teacher.my_func(data), error=1e-8)
-    return bulkhours.is_equal(data_test, data_ref=0.9525741268)
-    return bulkhours.is_equal(data_test, data_ref=np.array([1, 2, 3]), max_score=5, policy="strict", error=1e-8)
-    return bulkhours.is_equal(data_test, data_ref=3, max_score=5, policy="gaussian", error=1e-8)

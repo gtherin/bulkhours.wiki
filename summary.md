@@ -31,3 +31,8 @@ summary(
 
 ### Examples
 
+```python
+bulkhours.admin.summary()
+```
+
+

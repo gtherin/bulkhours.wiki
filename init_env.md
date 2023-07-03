@@ -18,7 +18,10 @@ init_env(packages=None, email=None, subject=None, notebook_id=None, database=Non
 > * A simple string pointing to a file. With this solution, users should deal with separating informations between students and teachers
 Examples:
 ```python
+# This file will be loaded from the bulkhours package
 database ="data/cache/course2.json"
+
+# This file will be loaded from the server absolute path
 database ="/content/mydatabase.json"
 ```
 > * A string with an identifier token. This token gives you access to: a real-time database (with id check), api to openai, huggingface, etc.

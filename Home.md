@@ -25,7 +25,7 @@
 > 🧑‍🎓As a student: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.student.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.student.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.student.ipynb) 
 
 <a id="2_Course_Edition"></a>
-### 📋[**`2.Course Edition`**](https://github.com/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb)
+### 📋[**`2.Classroom/Course administration`**](https://github.com/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb)
 - Edit the classrooms composition,
 - Edit the notebooks and global parameters,
 - How to follow up the students activity.<br/>

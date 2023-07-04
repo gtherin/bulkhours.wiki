@@ -38,13 +38,13 @@
 
 
 <a id="3_Simple_Cpp_Course"></a>
-### 🧮[**`4.C++/CUDA review`**](https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb)
+### 🧮[**`4.C++/CUDA review`**](https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [[🧑‍🎓as a student]](https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.student.ipynb)
 - Create a exercice with real-time monitoring,
 - Vizualize the exercice of a student,
 - Build up an automatic evaluation of the exercice.<br/>
 > 👨‍🏫As an evaluator: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) 
 >
-> 🧑‍🎓As a student: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) 
+> 🧑‍🎓As a student: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.student.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.student.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.student.ipynb) 
 
 <a id="5_Machine_Learning_reinforcement_Learning"></a>
 ### 🧠[**`5.Machine Learning example`**](https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb)
@@ -55,14 +55,14 @@
 > 👨‍🏫As an evaluator: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) 
 
 <a id="6_Predict_Covid_Cases"></a>
-### 🦠[**`6.Various data science examples`**](https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb)
+### 🦠[**`6.Various data science examples`**](https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [[🧑‍🎓as a student]](https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.student.ipynb)
 - Inequalities vizualization per country,
 - Predict covid cases,
 - Aurora borealis predictions,
 - Plot the Moore's law.<br/>
-> 🧑‍🎓As a student: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) 
->
 > 👨‍🏫As an evaluator: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) 
+>
+> 🧑‍🎓As a student: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.student.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.student.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.student.ipynb)
 
 ## 🧑‍🎓Documentation of the main methods<a id="methods1"></a>
 

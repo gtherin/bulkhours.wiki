@@ -51,7 +51,7 @@
 > 🧑‍🎓As a student: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course_student.ipynb) [![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course_student.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course_student.ipynb) 
 
 <a id="5_Machine_Learning_reinforcement_Learning"></a>
-### 🧠[**`5.Machine Learning examples`**](https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [[🧑‍🎓version]](https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning_student.ipynb)
+### 🧠[**`5.Machine learning examples`**](https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning.ipynb) [[🧑‍🎓version]](https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_reinforcment_Learning_student.ipynb)
 - Check Chatgpt answers to an exercice,
 - Use Chatgpt to generate an exercice,
 - Use an existing network to tag a image,

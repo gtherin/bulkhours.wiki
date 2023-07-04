@@ -18,47 +18,6 @@
 - Direct source: https://ourworldindata.org/poverty
 - Reference site: https://pip.worldbank.org/
 
-```python
-
-def get_poverty(self, timeopt=None):
-    timeopt = self.data_info["timeopt"] if "timeopt" in self.data_info else None
-    df = self.read_raw_data(self.raw_data)
-    return geo_format(df, timeopt)
-```
-
-
-<details><summary>  
-<code>
-code.go
-</code> </summary>
-
-<code>
-func main() {
-   gaga
-}
-</code>
-
-    ```go
-    func main() {}
-    ```
-</details>
-
-
-
-
-
-<details>
-  <summary>Show code</summary>
-<blockquote>
-def get_poverty(self, timeopt=None):
-    timeopt = self.data_info["timeopt"] if "timeopt" in self.data_info else None
-    df = self.read_raw_data(self.raw_data)
-    return geo_format(df, timeopt)
-</blockquote>
-
-</details>
-
-
 <details>
   <summary>Show columns info</summary>
 > https://github.com/owid/poverty-data/blob/main/datasets/pip_codebook.csv
@@ -182,6 +141,16 @@ def get_poverty(self, timeopt=None):
 
 </details>
          
+
+<details>
+<summary>Show code</summary>
+<code>
+def get_poverty(self, timeopt=None):
+    timeopt = self.data_info["timeopt"] if "timeopt" in self.data_info else None
+    df = self.read_raw_data(self.raw_data)
+    return geo_format(df, timeopt)
+</code>
+</details>
 
 #### World Bank Poverty and Inequality data (with gpx extra info)
 #### `bulkhours.get_data("world.mappoverty")`
@@ -319,13 +288,11 @@ def get_poverty(self, timeopt=None):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_mappoverty(self, **kwargs):
     return get_mapgeneric(get_poverty(self, **kwargs))
-```
-
+</code>
 </details>
 
 #### World Bank Gdp data
@@ -355,9 +322,8 @@ def get_mappoverty(self, **kwargs):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_gdp(self, timeopt=None, **data_info):
     timeopt = self.data_info["timeopt"] if "timeopt" in self.data_info else None
     df = self.read_raw_data(self.raw_data)
@@ -365,8 +331,7 @@ def get_gdp(self, timeopt=None, **data_info):
     df.columns = ["country", "year", "gdp"]
 
     return geo_format(df, timeopt)
-```
-
+</code>
 </details>
 
 #### World Bank Gdp data (with gpx extra info)
@@ -400,13 +365,11 @@ def get_gdp(self, timeopt=None, **data_info):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_mapgdp(self, **kwargs):
     return get_mapgeneric(get_gdp(self, **kwargs))
-```
-
+</code>
 </details>
 
 #### Global economic data
@@ -448,14 +411,12 @@ def get_mapgdp(self, **kwargs):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_macro(self, **data_info):
     df = self.read_raw_data(self.raw_data)
     return geo_format(df, None)
-```
-
+</code>
 </details>
 
 #### Global economic data (with gpx extra info)
@@ -502,13 +463,11 @@ def get_macro(self, **data_info):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_mapmacro(self, **kwargs):
     return get_mapgeneric(get_macro(self, **kwargs))
-```
-
+</code>
 </details>
 
 #### Corruption index per country
@@ -516,9 +475,8 @@ def get_mapmacro(self, **kwargs):
 - Raw data: [corruption.csv](https://github.com/guydegnol/bulkhours/blob/main/data/corruption.csv)
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_corruption(self, show_truth=False, **data_info):
     show_truth = self.data_info["show_truth"] if "show_truth" in self.data_info else False
     df = self.read_raw_data(self.raw_data)
@@ -531,8 +489,7 @@ def get_corruption(self, show_truth=False, **data_info):
     df = df.dropna(subset=["annual_income", "gdp_per_capita", "unemployment_rate"])
 
     return geo_format(df, None)
-```
-
+</code>
 </details>
 
 #### Life expectancy versus GDP/capita per country
@@ -560,13 +517,11 @@ def get_corruption(self, show_truth=False, **data_info):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_life_expectancy_vs_gdp_2018(self, **data_info):
     return self.read_raw_data(self.raw_data).dropna()
-```
-
+</code>
 </details>
 
 #### Evolution du PIB et de ses composantes par rapport au trimestre precedent en volume en %
@@ -597,9 +552,8 @@ def get_life_expectancy_vs_gdp_2018(self, **data_info):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_fr_qgdp(self):
     data = StringIO(
         """quarter;gdp;Importations;consommation_menages;consommation_APU1;capital_fixe;capital_fixe_non_financieres;menages;APU1;Exportations;demande_interieure;Variations de stocks;Commerce exterieur
@@ -909,8 +863,7 @@ def get_fr_qgdp(self):
 
     # return get_unemployement()
     return df.sort_values("date")
-```
-
+</code>
 </details>
 
 #### Évolution du produit intérieur brut et de ses composantes
@@ -942,9 +895,8 @@ def get_fr_qgdp(self):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_fr_unemployement(self):
     data = StringIO(
         """quarter,1975-T1,1975-T2,1975-T3,1975-T4,1976-T1,1976-T2,1976-T3,1976-T4,1977-T1,1977-T2,1977-T3,1977-T4,1978-T1,1978-T2,1978-T3,1978-T4,1979-T1,1979-T2,1979-T3,1979-T4,1980-T1,1980-T2,1980-T3,1980-T4,1981-T1,1981-T2,1981-T3,1981-T4,1982-T1,1982-T2,1982-T3,1982-T4,1983-T1,1983-T2,1983-T3,1983-T4,1984-T1,1984-T2,1984-T3,1984-T4,1985-T1,1985-T2,1985-T3,1985-T4,1986-T1,1986-T2,1986-T3,1986-T4,1987-T1,1987-T2,1987-T3,1987-T4,1988-T1,1988-T2,1988-T3,1988-T4,1989-T1,1989-T2,1989-T3,1989-T4,1990-T1,1990-T2,1990-T3,1990-T4,1991-T1,1991-T2,1991-T3,1991-T4,1992-T1,1992-T2,1992-T3,1992-T4,1993-T1,1993-T2,1993-T3,1993-T4,1994-T1,1994-T2,1994-T3,1994-T4,1995-T1,1995-T2,1995-T3,1995-T4,1996-T1,1996-T2,1996-T3,1996-T4,1997-T1,1997-T2,1997-T3,1997-T4,1998-T1,1998-T2,1998-T3,1998-T4,1999-T1,1999-T2,1999-T3,1999-T4,2000-T1,2000-T2,2000-T3,2000-T4,2001-T1,2001-T2,2001-T3,2001-T4,2002-T1,2002-T2,2002-T3,2002-T4,2003-T1,2003-T2,2003-T3,2003-T4,2004-T1,2004-T2,2004-T3,2004-T4,2005-T1,2005-T2,2005-T3,2005-T4,2006-T1,2006-T2,2006-T3,2006-T4,2007-T1,2007-T2,2007-T3,2007-T4,2008-T1,2008-T2,2008-T3,2008-T4,2009-T1,2009-T2,2009-T3,2009-T4,2010-T1,2010-T2,2010-T3,2010-T4,2011-T1,2011-T2,2011-T3,2011-T4,2012-T1,2012-T2,2012-T3,2012-T4,2013-T1,2013-T2,2013-T3,2013-T4,2014-T1,2014-T2,2014-T3,2014-T4,2015-T1,2015-T2,2015-T3,2015-T4,2016-T1,2016-T2,2016-T3,2016-T4,2017-T1,2017-T2,2017-T3,2017-T4,2018-T1,2018-T2,2018-T3,2018-T4,2019-T1,2019-T2,2019-T3,2019-T4,2020-T1,2020-T2,2020-T3,2020-T4,2021-T1,2021-T2,2021-T3,2021-T4,2022-T1,2022-T2,2022-T3
@@ -973,8 +925,7 @@ Longue_duree,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,n
         df[c] = df[c].astype(str).str.replace(",", ".").astype(float)
     df["date"] = pd.PeriodIndex(df.index, freq="Q").to_timestamp()
     return df.sort_values("date")
-```
-
+</code>
 </details>
 
 #### United States Macroeconomic data (1959q1 - 2009q3)
@@ -1007,9 +958,8 @@ Longue_duree,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,nd,n
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_us_gdp(self, simplify=True):
     import statsmodels.api as sm  # Statistical models
 
@@ -1025,8 +975,7 @@ def get_us_gdp(self, simplify=True):
     us_okun["quarter"] = pd.PeriodIndex(us_okun["yquarter"], freq="Q").to_timestamp()
 
     return us_okun.set_index("quarter")
-```
-
+</code>
 </details>
 
 #### France Macroeconomic data
@@ -1046,9 +995,8 @@ def get_us_gdp(self, simplify=True):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_fr_gdp(self, simplify=True):
     gdp = get_fr_qgdp(self).reset_index()
     une = get_fr_unemployement(self).reset_index()
@@ -1065,8 +1013,7 @@ def get_fr_gdp(self, simplify=True):
         fr_okun["quarter"] = pd.PeriodIndex(fr_okun["yquarter"], freq="Q").to_timestamp()
 
     return fr_okun.set_index("quarter")
-```
-
+</code>
 </details>
 
 #### Cotisants, retraités et rapport démographique tous régimes en 2020
@@ -1087,9 +1034,8 @@ def get_fr_gdp(self, simplify=True):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_retraites(self):
     return (
         pd.read_csv(
@@ -1118,8 +1064,7 @@ year	active	retired	rapport
         .astype(float)
         .sort_index()
     )
-```
-
+</code>
 </details>
 
 #### Distribution des salaires mensuels nets en équivalent temps plein (EQTP) en 2020
@@ -1143,9 +1088,8 @@ year	active	retired	rapport
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_income(self):
     data = StringIO(
         """income	population
@@ -1248,8 +1192,7 @@ Plus de 9_000	183_314
     df["is_valid"] = ~df.index.isin([0, len(df) - 1])
 
     return df.set_index("xvalue")
-```
-
+</code>
 </details>
 
 #### Revenu salarial et salaire en EQTP annuels moyens selon le sexe en 2019
@@ -1273,9 +1216,8 @@ Plus de 9_000	183_314
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_salaires(self):
     data = StringIO(
         """
@@ -1303,8 +1245,7 @@ Secteur: Ensemble	18 970	24 420	22,3	26 430	31 510	16,1
         df[c] = df[c].str.replace(" ", "").str.replace(",", ".").astype(float)
 
     return df
-```
-
+</code>
 </details>
 
 #### Inégalités salariales entre femmes et hommes de 1995 à 2019
@@ -1327,9 +1268,8 @@ Secteur: Ensemble	18 970	24 420	22,3	26 430	31 510	16,1
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_histsalaires(self):
     data = StringIO(
         """
@@ -1366,8 +1306,7 @@ Année	écart relatif du revenu salarial moyen	écart relatif du revenu salarial
         df[c] = df[c].str.replace(" ", "").str.replace(",", ".").astype(float)
 
     return df
-```
-
+</code>
 </details>
 
 #### Age de la population au 1er janvier (fin novembre 2022)
@@ -1408,9 +1347,8 @@ Année	écart relatif du revenu salarial moyen	écart relatif du revenu salarial
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_apple(self):
     apple = self.read_raw_data(self.raw_data).iloc[-4 * 5 :]
 
@@ -1420,8 +1358,7 @@ def get_apple(self):
     apple.index = pd.date_range("2017-12-30", periods=20, freq="Q")
 
     return apple
-```
-
+</code>
 </details>
 
 #### Scipy list of available distributions
@@ -1429,15 +1366,13 @@ def get_apple(self):
 - Enrich data: [statsdata.py](https://github.com/guydegnol/bulkhours/blob/main/bulkhours/data/statsdata.py)  ([raw](https://raw.githubusercontent.com/guydegnol/bulkhours/main/bulkhours/data/statsdata.py))
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_scipy_distributions_list(self):
     import scipy as sp
 
     return [d for d in dir(sp.stats._continuous_distns) if not d in ["levy_stable", "studentized_range"]]
-```
-
+</code>
 </details>
 
 #### Oil production in Saudi Arabia from 1996 to 2007
@@ -1456,9 +1391,8 @@ def get_scipy_distributions_list(self):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_oil(self):
     return pd.Series(
         [
@@ -1477,8 +1411,7 @@ def get_oil(self):
         ],
         pd.date_range(start="1996", end="2008", freq="A"),
     ).to_frame("oil")
-```
-
+</code>
 </details>
 
 #### Air pollution data
@@ -1497,9 +1430,8 @@ def get_oil(self):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_air(self):
     air = pd.Series(
         [
@@ -1522,8 +1454,7 @@ def get_air(self):
         pd.date_range(start="1990", end="2005", freq="A"),
     )
     return air.to_frame("air")
-```
-
+</code>
 </details>
 
 #### Forecasting livestock, sheep in Asia: comparing forecasting performance of non-seasonal methods.
@@ -1542,9 +1473,8 @@ def get_air(self):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_livestock2(self):
     index = pd.date_range(start="1970", end="2001", freq="A")
     return pd.Series(
@@ -1583,8 +1513,7 @@ def get_livestock2(self):
         ],
         index,
     ).to_frame("livestock2")
-```
-
+</code>
 </details>
 
 #### Forecasting livestock, sheep in Asia: comparing forecasting performance of non-seasonal methods. (3)
@@ -1603,14 +1532,12 @@ def get_livestock2(self):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_livestock3(self):
     data = [407.9979, 403.4608, 413.8249, 428.105, 445.3387, 452.9942, 455.7402]
     return pd.Series(data, pd.date_range(start="2001", end="2008", freq="A")).to_frame("livestock3")
-```
-
+</code>
 </details>
 
 #### International visitor night in Australia (millions) < 2005
@@ -1628,9 +1555,8 @@ def get_livestock3(self):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_aust(self):
     data = [
         41.7275,
@@ -1659,8 +1585,7 @@ def get_aust(self):
         47.9137,
     ]
     return pd.Series(data, pd.date_range(start="2005", end="2010-Q4", freq="QS-OCT")).to_frame("aust")
-```
-
+</code>
 </details>
 
 #### International visitor night in Australia (millions) > 2005
@@ -1680,9 +1605,8 @@ def get_aust(self):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_air_passengers(self):
     df = self.read_raw_data(self.raw_data).set_index("Month")
 
@@ -1691,8 +1615,7 @@ def get_air_passengers(self):
     df["is_test"] = df.index >= df.index[120]
 
     return df
-```
-
+</code>
 </details>
 
 #### All-Transactions House Price Index for Houston
@@ -1711,9 +1634,8 @@ def get_air_passengers(self):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_hhousing(self):
     from pandas_datareader import data as pdr  # To get data
 
@@ -1722,8 +1644,7 @@ def get_hhousing(self):
     # Scale by 100 to get percentages
     housing = 100 * housing.asfreq("MS")
     return housing.to_frame()
-```
-
+</code>
 </details>
 
 #### Descriptive statistics of hourly wages in selected EU countries in 2010 (in PPS)
@@ -1747,9 +1668,8 @@ def get_hhousing(self):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_stats(self):
     return pd.read_csv(
         StringIO(
@@ -1780,8 +1700,7 @@ United Kingdom 16.368 7.590 36.390 53.933 0.4487
         ),
         sep=" ",
     ).set_index("Country")
-```
-
+</code>
 </details>
 
 #### Mincer equation parameters per country
@@ -1807,9 +1726,8 @@ United Kingdom 16.368 7.590 36.390 53.933 0.4487
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_params(self):
     return pd.read_csv(
         StringIO(
@@ -1839,8 +1757,7 @@ United_Kingdom 0.750457 0.34039 0.540786 -0.06146 0.186361 0.018298 0.096415 0.0
         ),
         sep=" ",
     ).set_index("Country")
-```
-
+</code>
 </details>
 
 #### Market prices of SP500 stocks
@@ -2360,15 +2277,13 @@ United_Kingdom 0.750457 0.34039 0.540786 -0.06146 0.186361 0.018298 0.096415 0.0
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_dfistor_count(self):
     columns = ["processor", "count", "date", "designer", "manufacturer", "engraving_scale", "area", "density", "ref"]
     df = flops.get_table_from_wiki(wpage="Transistor_count", in_table="Voodoo Graphics", columns=columns)
     return df.iloc[:-1]
-```
-
+</code>
 </details>
 
 #### Semiconductor device fabrication: MOSFET scaling
@@ -2387,13 +2302,11 @@ def get_dfistor_count(self):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_engraving_scale(self):
     return flops.get_engraving_scale(verbose=True)
-```
-
+</code>
 </details>
 
 #### FLOPS sub-units
@@ -2413,13 +2326,11 @@ def get_engraving_scale(self):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_FLOPS(self):
     return flops.get_table_from_wiki("FLOPS", "Computer performance")
-```
-
+</code>
 </details>
 
 #### FLOPS for gpus
@@ -2441,13 +2352,11 @@ def get_FLOPS(self):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_FLOPS(self):
     return flops.get_table_from_wiki("FLOPS", "NVIDIA", columns=["date", "un_costs", "costs", "platform", "comments"])
-```
-
+</code>
 </details>
 
 #### FLOPS for cpus
@@ -2473,9 +2382,8 @@ def get_FLOPS(self):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_cpus(self):
     columns = ["processor", "count", "date", "designer", "engraving_scale", "area", "density"]
     df = flops.get_table_from_wiki(
@@ -2507,8 +2415,7 @@ def get_cpus(self):
     df["engraving_scale3"] = df["engraving_scale3"].fillna(1).astype(float)
 
     return df
-```
-
+</code>
 </details>
 
 #### Computational capacity of the fastest supercomputers
@@ -2907,9 +2814,8 @@ bkc.pi := 3.141593  #
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_sunspots(self):
     dta = pd.read_json(self.raw_data)
     sunspots = dta.set_index("time-tag")
@@ -2920,8 +2826,7 @@ def get_sunspots(self):
     sunspots = sunspots.resample("Q").mean().iloc[-400:]
 
     return sunspots
-```
-
+</code>
 </details>
 
 
@@ -3104,9 +3009,8 @@ def get_sunspots(self):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_concentrations(self, zone="World", **data_info):
     df = self.read_raw_data(self.raw_data)
 
@@ -3115,8 +3019,7 @@ def get_concentrations(self, zone="World", **data_info):
     if zone is not None:
         df = df.query(f"country == '{zone}'")
     return df
-```
-
+</code>
 </details>
 
 #### Greenhouse effect gaz concentrations
@@ -3161,13 +3064,11 @@ def get_concentrations(self, zone="World", **data_info):
          
 
 <details>
-  <summary>Show code</summary>
-```python
-
+<summary>Show code</summary>
+<code>
 def get_mapconcentrations(self, **kwargs):
     return get_mapgeneric(get_concentrations(self, **kwargs))
-```
-
+</code>
 </details>
 
 #### Data on CO2 and Greenhouse Gas Emissions by Our World in Data

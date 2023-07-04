@@ -11,7 +11,7 @@
 > * 🔗[**`evaluation_cell_id`**](evaluation_cell_id)
 > * 🧮[**`compile_and_exec`**](compile_and_exec)
 > * 📈[**`bulkhours.get_data`**](get_data)
-* [👨‍🏫Teachers'methods](#methods2)
+* [👨‍🏫Evaluators'methods](#methods2)
 > * ❓[**`student_evaluation_function`**](student_evaluation_function)
 > * 💡[**`student_explanation_function`**](student_explanation_function)
 > * 💻[**`bulkhours.is_equal`**](is_equal)

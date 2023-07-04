@@ -141,6 +141,13 @@
 
 </details>
          
+```python
+
+def get_poverty(self, timeopt=None):
+    timeopt = self.data_info["timeopt"] if "timeopt" in self.data_info else None
+    df = self.read_raw_data(self.raw_data)
+    return geo_format(df, timeopt)
+```
 
 <details>
   <summary>Show code</summary>

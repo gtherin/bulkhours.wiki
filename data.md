@@ -18,6 +18,47 @@
 - Direct source: https://ourworldindata.org/poverty
 - Reference site: https://pip.worldbank.org/
 
+```python
+
+def get_poverty(self, timeopt=None):
+    timeopt = self.data_info["timeopt"] if "timeopt" in self.data_info else None
+    df = self.read_raw_data(self.raw_data)
+    return geo_format(df, timeopt)
+```
+
+
+<details><summary>  
+<code>
+code.go
+</code> </summary>
+
+<code>
+func main() {
+   gaga
+}
+</code>
+
+    ```go
+    func main() {}
+    ```
+</details>
+
+
+
+
+
+<details>
+  <summary>Show code</summary>
+<blockquote>
+def get_poverty(self, timeopt=None):
+    timeopt = self.data_info["timeopt"] if "timeopt" in self.data_info else None
+    df = self.read_raw_data(self.raw_data)
+    return geo_format(df, timeopt)
+</blockquote>
+
+</details>
+
+
 <details>
   <summary>Show columns info</summary>
 > https://github.com/owid/poverty-data/blob/main/datasets/pip_codebook.csv
@@ -141,25 +182,6 @@
 
 </details>
          
-```python
-
-def get_poverty(self, timeopt=None):
-    timeopt = self.data_info["timeopt"] if "timeopt" in self.data_info else None
-    df = self.read_raw_data(self.raw_data)
-    return geo_format(df, timeopt)
-```
-
-<details>
-  <summary>Show code</summary>
-```python
-
-def get_poverty(self, timeopt=None):
-    timeopt = self.data_info["timeopt"] if "timeopt" in self.data_info else None
-    df = self.read_raw_data(self.raw_data)
-    return geo_format(df, timeopt)
-```
-
-</details>
 
 #### World Bank Poverty and Inequality data (with gpx extra info)
 #### `bulkhours.get_data("world.mappoverty")`

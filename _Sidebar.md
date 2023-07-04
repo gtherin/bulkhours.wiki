@@ -5,7 +5,7 @@
 > 3. 🌍[**`Global Warming: dataset studies`**](Home#7_Add_new_dataset) 
 > 4. 🧮[**`C++/CUDA review`**](Home#3_Simple_Cpp_Course)
 > 5. 🧠[**`A bit of Machine Learning`**](Home#5_Machine_Learning_reinforcement_Learning)
-> 6. 🦠[**`Predict Covid Cases`**](Home#6_Predict_Covid_Cases)
+> 6. 🦠[**`A bit of data science`**](Home#6_Predict_Covid_Cases)
 * [🧑‍🎓Main methods](#methods1)
 > * 📱[**`bulkhours.init_env`**](init_env)
 > * 🔗[**`evaluation_cell_id`**](evaluation_cell_id)

@@ -23,7 +23,7 @@ usage: %%evaluation_cell_id -i CELL_ID
 You have several types of cell available, 
 
 ### Parameters
-* **CELL_ID**: email of the student/teacher
+* **CELL_ID**: unique id of the cell, specific to an exercice
 * **CELL_TYPE**: subject of the course. Recommended to be unique for one entire subject
 * **LABEL**: id of the current notenook. Recommended to be unique per notebook
 * **WIDGETS**: database variable is used to configure the evaluation database

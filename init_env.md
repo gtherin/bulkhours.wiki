@@ -6,15 +6,15 @@ Initialize the environment of the user.
 
 ### Signature
 ```python
-init_env(packages=None, email=None, subject=None, notebook_id=None, database=None, 
+init_env(email=None, notebook_id=None, database=None, subject=None, 
          openai_token=None, huggingface_token=None, packages=None, **kwargs)
 ```
 
 ### Parameters
 * **email**: email of the student/teacher
-* **subject**: subject of the course. Recommended to be unique for one entire subject
 * **notebook_id**: id of the current notenook. Recommended to be unique per notebook
 * **database**: database variable is used to configure the evaluation database
+* **subject**: subject of the course. Recommended to be unique for one entire subject
 > * A simple string pointing to a file. With this solution, users should deal with separating informations between students and teachers
 Examples:
 ```python

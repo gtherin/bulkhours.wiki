@@ -9,9 +9,11 @@ evaluate(cell_id, user="NEXT", show_correction=False, style=None, **kwargs)
 
 ### Parameters
 
-* **cell_id**: min_score of a student for this exercice
-* **show_correction**: max_score of a student for this exercice
-* **style**: None, might be dark
+* **cell_id**: unique id of the cell, specific to an exercice
+* **user**: which user I want to evaluate
+> If user==NEXT, will show the first student with no evaluation
+* **show_correction**: show solution of the exercice (side by side)
+* **style**: light by default, might be dark
 
 ### Examples
 

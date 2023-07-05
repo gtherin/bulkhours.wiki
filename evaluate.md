@@ -1,4 +1,4 @@
-[Description](#Description) [Signature](#Signature) [Parameters](#Parameters) [Examples](#Examples)
+[📖Description](#Description) [📎Signature](#Signature) [📜Parameters](#Parameters) [📈Examples](#Examples)
 
 ### Description
 

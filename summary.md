@@ -4,15 +4,7 @@
 
 ### Signature
 ```python
-summary(
-    no_admin=False,
-    reload_cache=True,
-    cinfo="*.n",
-    update_git=False,
-    columns=None,
-    cmap="RdBu",  # bwr_r RdBu
-    **kwargs,
-)
+summary(no_admin=False, reload_cache=True, cinfo="*.n", update_git=False, columns=None, cmap="RdBu" **kwargs)
 ```
 
 ### Parameters

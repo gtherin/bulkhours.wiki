@@ -6,6 +6,7 @@ The Jupyter Notebook is the original web application for creating and sharing co
 
 # Cell<a id="notebook_cell"></a>
 [](nbstruct.png)
+![](../../blob/master/data/nbstruct.jpg)
 
 
 # Magic command<a id="magic_command"></a>

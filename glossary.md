@@ -1,4 +1,6 @@
-# Notebooks
+[Notebook](#Notebook) [Magic command](#Magic_command) [Cell](#Cell)
+
+# Notebook
 
 ## Jupyter notebook<a id="jupyter_notebook"></a>
 

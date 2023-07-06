@@ -5,9 +5,7 @@
 The Jupyter Notebook is the original web application for creating and sharing computational documents. It offers a simple, streamlined, document-centric experience.
 
 # Cell<a id="notebook_cell"></a>
-[](nbstruct.png)
-![](../../blob/master/data/nbstruct.jpg)
-
+![notebook](https://github.com/guydegnol/bulkhours/blob/main/data/nbstruct.png)
 
 # Magic command<a id="magic_command"></a>
 

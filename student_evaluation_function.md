@@ -27,7 +27,7 @@ student_evaluation_function(int max_score=10, int min_score=10, bool debug=false
 * **min_score**: min_score of a student for this exercice
 * **max_score**: max_score of a student for this exercice
 * **debug**: run in debug mode
-* **run**: run the code for the current cell
+* **run**: automatically run the code for the current cell
 * **show_code**: show the code of the evaluation method
 
 ### Returns

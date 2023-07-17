@@ -4,7 +4,8 @@
 
 When giving a course, we want to link students notebooks cells with the teachers one:
 
-![](https://github.com/guydegnol/bulkhours/blob/main/data/Evaluation.gif)
+![](https://huggingface.co/datasets/guydegnol/bulkhours/resolve/main/Evaluation.gif)
+
 
 To do that, we need to tag a [cell](glossary#notebook_cell) with a unique id.
 This is the purpose of the [magic command](glossary#magic_command) `evaluation_cell_id`

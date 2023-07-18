@@ -10,8 +10,7 @@ There ara many solution to open a jupyter notebook file ():
 
 The Jupyter Notebook is the original web application for creating and sharing computational documents. It offers a simple, streamlined, document-centric experience. It is 
 
-![notebook](https://github.com/guydegnol/bulkhours/blob/main/data/nbstruct.png)
-
+![notebook](https://huggingface.co/datasets/guydegnol/bulkhours/resolve/main/nbstruct.png)
 
 # Magic command<a id="magic_command"></a>
 

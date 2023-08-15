@@ -9,7 +9,7 @@
 - 👨‍💻Tools to develop in C/C++/CUDA within a jupyter notebook environement (with a python kernel),
 - 🧠Simple Interfaces with new machine learning trends packages🤗.
 
->⚠️The documentation writing is an on-going process🚧(📧 [contact](mailto:bulkhours@guydegnol.net)).
+>📧 [contact](mailto:bulkhours@guydegnol.net)
 
 
 ## 🎒Usage in few examples<a id="examples"></a>

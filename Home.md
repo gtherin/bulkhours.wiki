@@ -2,9 +2,9 @@
 
 ![](https://github.com/guydegnol/bulkhours/blob/main/data/BulkHours.png)
 
-## 🛠️The aim of the package (tailored to data science and IT courses):<a id="aim"></a>
+## 🛠️The aim of the package:<a id="aim"></a>
 - 🔗Create a real-time interactivity between 🧑‍🎓students and 👨‍🏫evaluators (through Jupyter notebooks),
-- 📈Serve as as data provider for practical case studies to support courses ([dataset list](https://github.com/guydegnol/bulkhours/blob/main/data/README.md)),
+- 📈Serve as as data provider for practical case studies to support courses (**data science, physics and IT for now**),
 - 🤖Automatic evaluation of students,
 - 👨‍💻Tools to develop in C/C++/CUDA within a jupyter notebook environement (with a python kernel),
 - 🧠Simple Interfaces with new machine learning trends packages🤗.

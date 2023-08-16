@@ -9,6 +9,7 @@
 - 👨‍💻Tools to develop in C/C++/CUDA within a jupyter notebook environement (with a python kernel),
 - 🧠Simple Interfaces with new machine learning trends packages🤗.
 
+>[With great feed-backs 🚀🏆🎯 from users](https://github.com/guydegnol/bulkhours/wiki/feedbacks), there is an on-going effort to industrialize the package.
 >📧 [contact](mailto:bulkhours@guydegnol.net)
 
 

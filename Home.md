@@ -13,7 +13,7 @@
 >📧 [contact](mailto:bulkhours@guydegnol.net)
 
 
-[![Watch the video](https://img.youtube.com/vi/WbQrCVIbQ0g/hqdefault.jpg)](https://youtube.com/shorts/WbQrCVIbQ0g)
+https://github.com/guydegnol/wildcamp/assets/82407580/46f7f587-d588-44a3-9700-81f76dad3a7e
 
 ## 🎒Usage in few examples<a id="examples"></a>
 

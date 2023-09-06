@@ -12,10 +12,6 @@
 >[With great feed-backs 🚀🏆🎯 from users](https://github.com/guydegnol/bulkhours/wiki/feedbacks), there is an on-going effort to industrialize the package.
 >📧 [contact](mailto:bulkhours@guydegnol.net)
 
-
-
-https://github.com/guydegnol/bulkhours/assets/82407580/bfe2456b-1235-45c6-a39f-275fff26d8ec
-
 https://github.com/guydegnol/wildcamp/assets/82407580/46f7f587-d588-44a3-9700-81f76dad3a7e
 
 

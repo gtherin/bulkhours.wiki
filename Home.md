@@ -12,7 +12,7 @@
 >[With great feed-backs 🚀🏆🎯 from users](https://github.com/guydegnol/bulkhours/wiki/feedbacks), there is an on-going effort to industrialize the package.
 >📧 [contact](mailto:bulkhours@guydegnol.net)
 
-https://github.com/guydegnol/wildcamp/assets/82407580/46f7f587-d588-44a3-9700-81f76dad3a7e
+https://github.com/gtherin/bulkhours/assets/82407580/a37265fe-7d71-48f6-b605-e8b3cbe461e7
 
 
 ## 🎒Usage in few examples<a id="examples"></a>

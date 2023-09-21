@@ -12,8 +12,7 @@
 >[With great feed-backs 🚀🏆🎯 from users](https://github.com/guydegnol/bulkhours/wiki/feedbacks), there is an on-going effort to industrialize the package.
 >📧 [contact](mailto:contact@bulkhours.fr)
 
-https://github.com/gtherin/bulkhours/assets/82407580/a37265fe-7d71-48f6-b605-e8b3cbe461e7
-
+https://github.com/gtherin/bulkhours/assets/82407580/9dfdac41-bc9d-466f-ad44-b26c9c0c089c
 
 ## 🎒Usage in few examples<a id="examples"></a>
 

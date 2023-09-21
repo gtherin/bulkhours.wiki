@@ -10,7 +10,7 @@
 - 🧠Simple Interfaces with new machine learning trends packages🤗.
 
 >[With great feed-backs 🚀🏆🎯 from users](https://github.com/guydegnol/bulkhours/wiki/feedbacks), there is an on-going effort to industrialize the package.
->📧 [contact](mailto:contact@bulkhours.fr)
+>📧 [contact](mailto:contact@bulkhours.eu)
 
 https://github.com/gtherin/bulkhours/assets/82407580/9dfdac41-bc9d-466f-ad44-b26c9c0c089c
 

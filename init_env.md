@@ -43,7 +43,7 @@ database = {
 * **huggingface_token**: to activate huggingface functionalities [chatgpt, dall-e]
 * **packages**: packages to to be installed from pip or apt-get
 
-[[Source code]](https://github.com/guydegnol/bulkhours/blob/09cbce81b80bf772053347399089c836e7f89377/bulkhours/core/logins.py)
+[[Source code]](https://github.com/gtherin/bulkhours/blob/09cbce81b80bf772053347399089c836e7f89377/bulkhours/core/logins.py)
 
 ### Examples
 ```python

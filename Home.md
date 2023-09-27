@@ -1,6 +1,6 @@
 # Welcome to BulkHours documentation page
 
-![](https://github.com/guydegnol/bulkhours/blob/main/data/BulkHours.png)
+![](https://github.com/gtherin/bulkhours/blob/main/data/BulkHours.png)
 
 ## 🛠️The aim of the package:<a id="aim"></a>
 - 🔗Create a real-time interactivity between 🧑‍🎓students and 👨‍🏫evaluators (through Jupyter notebooks),
@@ -9,7 +9,7 @@
 - 👨‍💻Tools to develop in C/C++/CUDA within a jupyter notebook environement (with a python kernel),
 - 🧠Simple Interfaces with new machine learning trends packages🤗.
 
->[With great feed-backs 🚀🏆🎯 from users](https://github.com/guydegnol/bulkhours/wiki/feedbacks), there is an on-going effort to industrialize the package.
+>[With great feed-backs 🚀🏆🎯 from users](https://github.com/gtherin/bulkhours/wiki/feedbacks), there is an on-going effort to industrialize the package.
 >📧 [contact](mailto:contact@bulkhours.eu)
 
 https://github.com/gtherin/bulkhours/assets/82407580/d9f71881-1d0a-4d00-8e3c-bd5c84a9974e
@@ -18,86 +18,86 @@ https://github.com/gtherin/bulkhours/assets/82407580/d9f71881-1d0a-4d00-8e3c-bd5
 
 
 <a id="1_Simple_Exercice_Automation"></a>
-### 🔗[**`1.Sigmoid: evaluation automation`**](https://github.com/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) [[🧑‍🎓version]](https://github.com/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation_student.ipynb) 
+### 🔗[**`1.Sigmoid: evaluation automation`**](https://github.com/gtherin/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb) [[🧑‍🎓version]](https://github.com/gtherin/bulkhours/blob/main/examples/1_Simple_Exercice_Automation_student.ipynb) 
 - Create a exercice with real-time monitoring,
 - Vizualize the exercice of a student,
 - Build up an automatic evaluation of the exercice.<br/>
 > 👨‍🏫As an evaluator: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb)
 [![Open in AWS Studio](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb)
+[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/gtherin/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb)
 [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation.ipynb)
 >
 > 🧑‍🎓As a student: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation_student.ipynb)
 [![Open in AWS Studio](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation_student.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation_student.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation_student.ipynb) 
+[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/gtherin/bulkhours/blob/main/examples/1_Simple_Exercice_Automation_student.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/1_Simple_Exercice_Automation_student.ipynb) 
 
 <a id="2_Course_Edition"></a>
-### 📋[**`2.Classroom/course administration`**](https://github.com/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb) [[🧑‍🎓version]](https://github.com/guydegnol/bulkhours/blob/main/examples/2_Course_Edition_student.ipynb) 
+### 📋[**`2.Classroom/course administration`**](https://github.com/gtherin/bulkhours/blob/main/examples/2_Course_Edition.ipynb) [[🧑‍🎓version]](https://github.com/gtherin/bulkhours/blob/main/examples/2_Course_Edition_student.ipynb) 
 - Edit the classrooms composition,
 - Edit the notebooks and global parameters,
 - How to follow up the students activity.<br/>
 > 👨‍🏫As an evaluator: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb)
 [![Open in AWS Studio](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb) 
+[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/gtherin/bulkhours/blob/main/examples/2_Course_Edition.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/2_Course_Edition.ipynb) 
 >
 > 🧑‍🎓As a student: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/2_Course_Edition_student.ipynb)
 [![Open in AWS Studio](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/guydegnol/bulkhours/blob/main/examples/2_Course_Edition_student.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/2_Course_Edition_student.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/2_Course_Edition_student.ipynb) 
+[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/gtherin/bulkhours/blob/main/examples/2_Course_Edition_student.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/2_Course_Edition_student.ipynb) 
 
 <a id="7_Add_new_dataset"></a>
-### 🌍[**`3.Global warming: dataset studies`**](https://github.com/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset.ipynb) [[🧑‍🎓version]](https://github.com/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset_student.ipynb) 
+### 🌍[**`3.Global warming: dataset studies`**](https://github.com/gtherin/bulkhours/blob/main/examples/7_Add_new_dataset.ipynb) [[🧑‍🎓version]](https://github.com/gtherin/bulkhours/blob/main/examples/7_Add_new_dataset_student.ipynb) 
 - How to explore data in the package,
 - How to load data from the package,
 - How to add a new dataset.<br/>
 > 👨‍🏫As an evaluator: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset.ipynb)
 [![Open in AWS Studio](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset.ipynb) 
+[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/gtherin/bulkhours/blob/main/examples/7_Add_new_dataset.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset.ipynb) 
 >
 > 🧑‍🎓As a student: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset_student.ipynb)
 [![Open in AWS Studio](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset_student.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset_student.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset_student.ipynb) 
+[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/gtherin/bulkhours/blob/main/examples/7_Add_new_dataset_student.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/7_Add_new_dataset_student.ipynb) 
 
 
 <a id="3_Simple_Cpp_Course"></a>
-### 🧮[**`4.C++/CUDA review`**](https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [[🧑‍🎓version]](https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course_student.ipynb)
+### 🧮[**`4.C++/CUDA review`**](https://github.com/gtherin/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [[🧑‍🎓version]](https://github.com/gtherin/bulkhours/blob/main/examples/3_Simple_Cpp_Course_student.ipynb)
 - Create a exercice with real-time monitoring,
 - Vizualize the exercice of a student,
 - Build up an automatic evaluation of the exercice.<br/>
 > 👨‍🏫As an evaluator: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb)
 [![Open in AWS Studio](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) 
+[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/gtherin/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course.ipynb) 
 >
 > 🧑‍🎓As a student: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course_student.ipynb)
 [![Open in AWS Studio](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course_student.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course_student.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course_student.ipynb) 
+[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/gtherin/bulkhours/blob/main/examples/3_Simple_Cpp_Course_student.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/3_Simple_Cpp_Course_student.ipynb) 
 
 <a id="5_Machine_Learning_reinforcement_Learning"></a>
-### 🧠[**`5.Machine learning examples`**](https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning.ipynb) [[🧑‍🎓version]](https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_student.ipynb)
+### 🧠[**`5.Machine learning examples`**](https://github.com/gtherin/bulkhours/blob/main/examples/5_Machine_Learning.ipynb) [[🧑‍🎓version]](https://github.com/gtherin/bulkhours/blob/main/examples/5_Machine_Learning_student.ipynb)
 - Check Chatgpt answers to an exercice,
 - Use Chatgpt to generate an exercice,
 - Use an existing network to tag a image,
 - Train a lunar landing system.<br/>
 > 👨‍🏫As an evaluator: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning.ipynb)
 [![Open in AWS Studio](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning.ipynb) 
+[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/gtherin/bulkhours/blob/main/examples/5_Machine_Learning.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning.ipynb) 
 >
 > 🧑‍🎓As a student: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_student.ipynb)
 [![Open in AWS Studio](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_student.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_student.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_student.ipynb) 
+[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/gtherin/bulkhours/blob/main/examples/5_Machine_Learning_student.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/5_Machine_Learning_student.ipynb) 
 
 <a id="6_Predict_Covid_Cases"></a>
-### 🦠[**`6.Data science examples`**](https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [[🧑‍🎓version]](https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases_student.ipynb)
+### 🦠[**`6.Data science examples`**](https://github.com/gtherin/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [[🧑‍🎓version]](https://github.com/gtherin/bulkhours/blob/main/examples/6_Predict_Covid_Cases_student.ipynb)
 - Inequalities vizualization per country,
 - Predict covid cases,
 - Aurora borealis predictions,
 - Plot the Moore's law.<br/>
 > 👨‍🏫As an evaluator: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb)
 [![Open in AWS Studio](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) 
+[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/gtherin/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases.ipynb) 
 >
 > 🧑‍🎓As a student: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases_student.ipynb)
 [![Open in AWS Studio](https://studiolab.sagemaker.aws/studiolab.svg)](https://studiolab.sagemaker.aws/import/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases_student.ipynb)
-[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases_student.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases_student.ipynb)
+[![Open In Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/gtherin/bulkhours/blob/main/examples/6_Predict_Covid_Cases_student.ipynb) [![Open in Visual Studio Code](https://img.shields.io/static/v1?logo=visualstudiocode&label=&message=Open%20in%20Visual%20Studio&labelColor=2c2c32&color=007acc&logoColor=007acc)](https://vscode.dev/github/guydegnol/bulkhours/blob/main/examples/6_Predict_Covid_Cases_student.ipynb)
 
 ## 🧑‍🎓Documentation of the main methods<a id="methods1"></a>
 
